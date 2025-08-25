@@ -1,0 +1,4 @@
+pandas==2.2.*
+deltalake==1.1.*
+pyarrow==21.0.*
+python-dotenv==1.1.*
